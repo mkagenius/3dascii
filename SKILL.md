@@ -3,8 +3,6 @@ name: ascii-scene-animation
 description: Build procedural 3D ASCII short films and lightweight browser demos with a timed camera, depth-aware glyph shading, and offline replay. Use when the deliverable is moving text art, not merely a terminal-themed page.
 ---
 
-[@mkagenius on X](https://x.com/mkagenius)
-
 # Animate a 3D scene in ASCII
 
 1. **Storyboard an action, not a dashboard.** Establish one object; give it a visible event and aftermath. Draw the action before adding labels. Color is a secondary cue, not the only way to tell states apart. Build a camera reveal that makes the ending physically clear.
